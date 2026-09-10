@@ -4,6 +4,14 @@ All notable changes to **advi-ui** are documented here.
 
 ---
 
+## [0.8.3] — 2026-09-10
+
+### Patch Changes
+
+- 24aec32: Fix `Toast` viewport being anchored to the top of the screen on mobile. It now anchors to `bottom-0 left-0` (full width) on mobile, matching the same bottom-right stacking direction used on desktop (`sm:` and up, unchanged), instead of switching direction between breakpoints.
+
+---
+
 ## [0.8.2] — 2026-09-10
 
 ### Patch Changes
