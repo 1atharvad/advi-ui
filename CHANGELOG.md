@@ -4,11 +4,13 @@ All notable changes to **advi-ui** are documented here.
 
 ---
 
-## [0.8.1] — 2026-09-10
+## [0.8.2] — 2026-09-10
 
 ### Patch Changes
 
 - 93c596f: Fix `Modal` emitting a React "Received `true` for a non-boolean attribute `inert`" console warning when closed. The `inert` DOM attribute now renders as `inert=""` instead of `inert="true"`, matching the correct HTML boolean-attribute convention.
+
+Note: this supersedes `0.8.1`, which was unpublished — that release was built from a stale `dist/` missing `fonts.css`, `base.css`, and theme assets, breaking the `advi-ui/fonts` and `advi-ui/styles` subpath imports. `0.8.2` contains the same source change with a correct full build.
 
 ---
 
