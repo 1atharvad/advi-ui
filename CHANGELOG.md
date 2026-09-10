@@ -4,6 +4,14 @@ All notable changes to **advi-ui** are documented here.
 
 ---
 
+## [0.8.1] — 2026-09-10
+
+### Patch Changes
+
+- 93c596f: Fix `Modal` emitting a React "Received `true` for a non-boolean attribute `inert`" console warning when closed. The `inert` DOM attribute now renders as `inert=""` instead of `inert="true"`, matching the correct HTML boolean-attribute convention.
+
+---
+
 ## [0.8.0] — 2026-09-06
 
 ### Minor Changes
