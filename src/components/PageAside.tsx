@@ -66,7 +66,7 @@ interface PageAsideProps {
   items: AsideItem[]
   open?: boolean
   onToggle?: () => void
-  title?: React.ReactNode
+  title?: React.ReactNode | ((open: boolean) => React.ReactNode)
   footer?: (open: boolean) => React.ReactNode
   openWidth?: string
   className?: string
@@ -96,7 +96,7 @@ const PageAside = ({
     )}>
       {title && (
         <div className="vi-aside-header">
-          <span className="vi-aside-title">{title}</span>
+          <div className="vi-aside-title">{typeof title === 'function' ? title(isOpen) : title}</div>
         </div>
       )}
 
