@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { PageAside, AsideBtn, AsideText } from "@/components/PageAside";
-import { Home, Users, BarChart, FileText, Settings, LogOut, Info } from "lucide-react";
+import { Home, Users, BarChart, FileText, Settings, LogOut, Info, Layers } from "lucide-react";
 
 const navItems = [
   { icon: <Home className="h-4 w-4" />, label: "Home" },
@@ -405,6 +405,63 @@ const [open, setOpen] = useState(false);
         />
         <div className="flex-1 p-8 text-sm text-muted-foreground">
           Click the chevron to expand.
+        </div>
+      </div>
+    );
+  },
+};
+
+export const WithComponentTitle: Story = {
+  name: "Component Title",
+  parameters: {
+    docs: {
+      description: {
+        story: "`title` also accepts `(open: boolean) => ReactNode`, so a full logo can render when expanded and a compact icon-only version when collapsed — instead of a full-width component silently clipping in the narrow rail.",
+      },
+      source: {
+        language: "tsx",
+        code: `
+const [open, setOpen] = useState(true);
+
+<PageAside
+  open={open}
+  onToggle={() => setOpen(o => !o)}
+  title={(isOpen) =>
+    isOpen ? (
+      <span className="flex items-center gap-2">
+        <Layers className="h-5 w-5 shrink-0" />
+        <span>Acme Inc.</span>
+      </span>
+    ) : (
+      <Layers className="h-5 w-5" />
+    )
+  }
+  items={items}
+/>`.trim(),
+      },
+    },
+  },
+  render: () => {
+    const [open, setOpen] = useState(true);
+    return (
+      <div className="h-screen flex">
+        <PageAside
+          open={open}
+          onToggle={() => setOpen(o => !o)}
+          title={(isOpen) =>
+            isOpen ? (
+              <span className="flex items-center gap-2">
+                <Layers className="h-5 w-5 shrink-0" />
+                <span>Acme Inc.</span>
+              </span>
+            ) : (
+              <Layers className="h-5 w-5" />
+            )
+          }
+          items={navItems.map(item => ({ ...item, onClick: () => {} }))}
+        />
+        <div className="flex-1 p-8 text-sm text-muted-foreground">
+          Click the chevron — the title swaps between the full logo and an icon-only mark.
         </div>
       </div>
     );

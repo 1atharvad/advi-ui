@@ -30,7 +30,7 @@ Pass \`open\` + \`onToggle\` to enable the expand/collapse toggle. Omit both for
 | \`items\` | \`AsideItem[]\` | — | Array of \`{ icon, label, onClick, active? }\` |
 | \`open\` | \`boolean\` | — | Controlled open state — omit for always-expanded |
 | \`onToggle\` | \`() => void\` | — | Toggle callback — required when \`open\` is provided |
-| \`title\` | \`ReactNode\` | — | Optional header — renders \`vi-aside-header\` when provided |
+| \`title\` | \`ReactNode \\| (open: boolean) => ReactNode\` | — | Optional header — renders \`vi-aside-header\` when provided. Use the function form to render a compact version when collapsed |
 | \`footer\` | \`(open: boolean) => ReactNode\` | — | Footer slot above the toggle button |
 | \`openWidth\` | \`string\` | \`"w-44"\` | Tailwind width class applied when expanded |
 | \`className\` | \`string\` | — | Extra classes on the \`<aside>\` element |
