@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     dts({
       insertTypesEntry: true,
-      exclude: ["src/stories/**/*", "**/*.stories.*"],
+      exclude: ["src/stories/**/*", "**/*.stories.*", "**/*.test.*"],
     }),
   ],
   resolve: {
