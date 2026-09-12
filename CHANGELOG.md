@@ -4,6 +4,14 @@ All notable changes to **advi-ui** are documented here.
 
 ---
 
+## [0.9.1] — 2026-09-12
+
+### Patch Changes
+
+- 3b9972a: Exclude test files (`**/*.test.*`) from `.d.ts` declaration generation. `vite-plugin-dts` was attempting to emit a declaration for `tokens.test.ts`, a Vitest file importing `node:fs`/`node:url` that isn't part of the public API, causing noisy (non-fatal) `TS2591` errors on every build.
+
+---
+
 ## [0.9.0] — 2026-09-12
 
 ### Minor Changes
