@@ -4,6 +4,14 @@ All notable changes to **advi-ui** are documented here.
 
 ---
 
+## [0.9.0] — 2026-09-12
+
+### Minor Changes
+
+- ec8f6b4: Add `Carousel` component — a lightweight, dependency-free carousel supporting swipe/touch gestures, prev/next arrows, dot indicators, looping, and autoplay. Slides are passed as `children` (any `ReactNode[]`), and the active slide can be controlled via `index`/`onChange` or left uncontrolled with `defaultIndex`.
+
+---
+
 ## [0.8.5] — 2026-09-10
 
 ### Patch Changes
