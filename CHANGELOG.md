@@ -4,6 +4,18 @@ All notable changes to **advi-ui** are documented here.
 
 ---
 
+## [0.10.0] — 2026-11-24
+
+### Minor Changes
+
+- 56383b4: Add `Avatar` and `Alert` components.
+
+  `Avatar` renders a circular image with an automatic fallback (initials, an icon, anything) when `src` is missing or fails to load — no broken-image icon. Supports `sm`/`default`/`lg`/`xl` sizes.
+
+  `Alert` is an inline, persistent status message (`default`/`success`/`error`/`warning`/`info` variants, each with a sensible default icon), for in-page context like form validation summaries or page-level warnings — distinct from the transient `Toast`. Supports an optional `title`, a dismiss button via `dismissible`/`onDismiss`, and `icon={null}` to render no icon.
+
+---
+
 ## [0.9.1] — 2026-09-12
 
 ### Patch Changes
