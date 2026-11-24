@@ -100,7 +100,7 @@ export const Carousel = ({
               aria-roledescription="slide"
               aria-label={`${i + 1} of ${count}`}
               aria-hidden={i !== currentIndex}
-              inert={i !== currentIndex ? ("" as unknown as true) : undefined}
+              inert={i !== currentIndex}
             >
               {slide}
             </div>

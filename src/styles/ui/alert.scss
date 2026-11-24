@@ -1,0 +1,69 @@
+@layer components {
+  .vi-alert {
+    @apply relative flex w-full items-start gap-3 rounded-lg border p-4;
+    @apply bg-background;
+
+    &-icon {
+      @apply shrink-0 [&>svg]:size-5 mt-0.5;
+    }
+
+    &-content {
+      @apply flex flex-1 flex-col gap-1 min-w-0;
+    }
+
+    &-title {
+      @apply text-sm font-semibold leading-5;
+    }
+
+    &-description {
+      @apply text-sm leading-5 opacity-90;
+    }
+
+    &-dismiss {
+      @apply shrink-0 rounded-md p-1 opacity-60 transition-opacity;
+      @apply hover:opacity-100 bg-transparent border-none cursor-pointer;
+    }
+
+    &-variant {
+      &-default {
+        @apply border-l-4 border-l-blue-500;
+
+        .vi-alert-icon {
+          @apply text-blue-500;
+        }
+      }
+
+      &-success {
+        @apply border-l-4 border-l-green-500;
+
+        .vi-alert-icon {
+          @apply text-green-600 dark:text-green-400;
+        }
+      }
+
+      &-error {
+        @apply border-l-4 border-l-red-500;
+
+        .vi-alert-icon {
+          @apply text-red-600 dark:text-red-400;
+        }
+      }
+
+      &-warning {
+        @apply border-l-4 border-l-orange-500;
+
+        .vi-alert-icon {
+          @apply text-orange-600 dark:text-orange-400;
+        }
+      }
+
+      &-info {
+        @apply border-l-4 border-l-sky-500;
+
+        .vi-alert-icon {
+          @apply text-sky-600 dark:text-sky-400;
+        }
+      }
+    }
+  }
+}

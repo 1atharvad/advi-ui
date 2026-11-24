@@ -1,0 +1,39 @@
+@layer components {
+  .vi-avatar {
+    @apply relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full;
+    @apply h-10 w-10 bg-muted;
+
+    &-image {
+      @apply h-full w-full object-cover;
+    }
+
+    &-fallback {
+      @apply flex h-full w-full items-center justify-center;
+      @apply text-sm font-medium text-muted-foreground;
+    }
+
+    &-sm {
+      @apply h-8 w-8;
+
+      .vi-avatar-fallback {
+        @apply text-xs;
+      }
+    }
+
+    &-lg {
+      @apply h-12 w-12;
+
+      .vi-avatar-fallback {
+        @apply text-base;
+      }
+    }
+
+    &-xl {
+      @apply h-16 w-16;
+
+      .vi-avatar-fallback {
+        @apply text-lg;
+      }
+    }
+  }
+}
