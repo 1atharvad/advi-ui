@@ -1,5 +1,10 @@
 # advi-ui
 
+[![npm version](https://img.shields.io/npm/v/advi-ui.svg)](https://www.npmjs.com/package/advi-ui)
+[![CI](https://github.com/1atharvad/advi-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/1atharvad/advi-ui/actions/workflows/ci.yml)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/advi-ui)](https://bundlephobia.com/package/advi-ui)
+[![license](https://img.shields.io/npm/l/advi-ui.svg)](./LICENSE)
+
 A personal React component library built with **Tailwind CSS**, **SCSS**, and **Storybook** — designed for clean, composable UI.
 
 **[Live Storybook →](https://advi-ui.vercel.app/)**
