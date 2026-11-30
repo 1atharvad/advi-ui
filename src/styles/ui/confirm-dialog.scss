@@ -1,0 +1,11 @@
+@layer components {
+  .vi-confirm-dialog {
+    &-message {
+      @apply text-sm text-muted-foreground;
+    }
+
+    &-item {
+      @apply mt-2 rounded-lg bg-secondary px-3 py-2 font-mono text-sm font-medium text-foreground;
+    }
+  }
+}

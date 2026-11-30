@@ -7,7 +7,7 @@
     }
 
     &-required {
-      @apply text-destructive;
+      @apply text-destructive-text;
     }
 
     &-description {
@@ -15,7 +15,7 @@
     }
 
     &-error {
-      @apply text-xs text-destructive font-medium;
+      @apply text-xs text-destructive-text font-medium;
     }
   }
 }

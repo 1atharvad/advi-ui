@@ -57,6 +57,7 @@ export const Select = forwardRef<HTMLDivElement, SelectProps>(
     const searchRef = useRef<HTMLInputElement>(null);
     const id = useId();
     const listboxId = `${id}-listbox`;
+    const labelId = label ? `${id}-label` : undefined;
 
     const selected = options.find((o) => o.value === value);
 
@@ -142,7 +143,7 @@ export const Select = forwardRef<HTMLDivElement, SelectProps>(
     return (
       <div className={cn("vi-select-container", className)} ref={containerRef}>
         {label && (
-          <label htmlFor={id} className="vi-select-label">
+          <label id={labelId} htmlFor={id} className="vi-select-label">
             {label}
           </label>
         )}
@@ -157,6 +158,8 @@ export const Select = forwardRef<HTMLDivElement, SelectProps>(
             aria-controls={open ? listboxId : undefined}
             aria-activedescendant={open && activeIndex >= 0 ? `${id}-opt-${activeIndex}` : undefined}
             aria-disabled={disabled || undefined}
+            aria-labelledby={labelId}
+            aria-label={labelId ? undefined : placeholder}
             className={cn(buttonVariants({ variant: "ghost" }), "vi-select-trigger")}
             onClick={() => !disabled && setOpen((o) => !o)}
             onKeyDown={handleKeyDown}

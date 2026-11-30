@@ -114,7 +114,7 @@ export const Password: Story = {
     docs: {
       description: {
         story:
-          "Pass `type=\"password\"` for the browser's native masked input. Combine `description` with password strength hints.",
+          "Pass `type=\"password\"` for the browser's native masked input, with no reveal/hide toggle. Combine `description` with password strength hints. For a reveal/hide toggle, use `PasswordInput` instead.",
       },
     },
   },

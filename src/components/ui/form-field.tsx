@@ -1,4 +1,4 @@
-import { useId, type ReactNode } from "react";
+import { useId, isValidElement, cloneElement, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 interface FormFieldProps {
@@ -23,6 +23,11 @@ export const FormField = ({
   const generatedId = useId();
   const fieldId = htmlFor ?? generatedId;
 
+  const field =
+    isValidElement<{ id?: string }>(children) && !children.props.id
+      ? cloneElement(children, { id: fieldId })
+      : children;
+
   return (
     <div className={cn("vi-form-field", className)}>
       {label && (
@@ -35,7 +40,7 @@ export const FormField = ({
           )}
         </label>
       )}
-      {children}
+      {field}
       {!error && description && (
         <p className="vi-form-field-description">{description}</p>
       )}

@@ -163,8 +163,9 @@ string. Components wrap the variable in `hsl(var(--x))` themselves.
 | `--muted-foreground` | Low-emphasis text (placeholders, descriptions, helper text) |
 | `--accent` | Hover/active highlight background (menu items, selected options) |
 | `--accent-foreground` | Text on accent background |
-| `--destructive` | Destructive action color (delete buttons, error states) |
-| `--destructive-foreground` | Text on destructive background |
+| `--destructive` | Destructive action background (delete/destructive buttons, badges) |
+| `--destructive-foreground` | Text on `--destructive` background |
+| `--destructive-text` | Destructive/error text rendered directly on a page or surface background (form validation errors, destructive menu items) — tuned separately from `--destructive` since a value that contrasts well as a button background doesn't necessarily contrast well as standalone text (and vice versa) |
 | `--border` | Default border color |
 | `--input` | Input/control border color |
 | `--ring` | Focus ring color |

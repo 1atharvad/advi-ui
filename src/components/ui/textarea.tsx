@@ -107,7 +107,7 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(
         )}
 
         {error && (
-          <p className="text-xs text-destructive font-medium">{error}</p>
+          <p className="text-xs text-destructive-text font-medium">{error}</p>
         )}
       </div>
     );

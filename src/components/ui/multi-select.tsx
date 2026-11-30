@@ -52,6 +52,7 @@ export const MultiSelect = forwardRef<HTMLDivElement, MultiSelectProps>(
     const searchRef = useRef<HTMLInputElement>(null);
     const id = useId();
     const listboxId = `${id}-listbox`;
+    const labelId = label ? `${id}-label` : undefined;
 
     const filteredOptions = useMemo(() => {
       if (!searchable || !query.trim()) return options;
@@ -131,7 +132,7 @@ export const MultiSelect = forwardRef<HTMLDivElement, MultiSelectProps>(
     return (
       <div className={cn("vi-multi-select-container", className)} ref={containerRef}>
         {label && (
-          <label htmlFor={id} className="vi-multi-select-label">
+          <label id={labelId} htmlFor={id} className="vi-multi-select-label">
             {label}
           </label>
         )}
@@ -144,8 +145,9 @@ export const MultiSelect = forwardRef<HTMLDivElement, MultiSelectProps>(
             aria-expanded={open}
             aria-haspopup="listbox"
             aria-controls={open ? listboxId : undefined}
-            aria-multiselectable="true"
             aria-disabled={disabled || undefined}
+            aria-labelledby={labelId}
+            aria-label={labelId ? undefined : placeholder}
             className={cn(buttonVariants({ variant: "ghost" }), "vi-multi-select-trigger")}
             onClick={() => !disabled && setOpen((o) => !o)}
             onKeyDown={handleKeyDown}

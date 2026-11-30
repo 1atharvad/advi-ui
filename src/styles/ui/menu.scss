@@ -32,10 +32,10 @@
       }
 
       &-destructive {
-        @apply text-destructive;
+        @apply text-destructive-text;
 
         &.vi-menu-item-active {
-          @apply bg-destructive/10 text-destructive;
+          @apply bg-destructive/10 text-destructive-text;
         }
       }
 

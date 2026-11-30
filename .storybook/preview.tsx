@@ -58,9 +58,7 @@ const preview: Preview = {
       },
     },
     a11y: {
-      // `npm run test:a11y` sets VITE_A11Y_STRICT=true to fail on violations;
-      // `npm test`/CI stays on 'todo' (log only) until known issues are fixed.
-      test: import.meta.env.VITE_A11Y_STRICT === 'true' ? 'error' : 'todo',
+      test: 'error',
     },
   },
 };
